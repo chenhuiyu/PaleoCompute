@@ -9,6 +9,10 @@
 
 <p align="center"><a href="#excavation-atlas">Explore the atlas</a> · <a href="#laboratory">Enter the lab</a> · <a href="#quick-start">Reproduce</a> · <a href="docs/excavation-backlog.md">Research backlog</a></p>
 
+## Interactive museum
+
+The [museum website source](docs/index.html) integrates Atlas, Lab, Playground and Archive. It includes a live browser-based stationary reward solver and an interactive learning automaton. GitHub Pages deployment is configured; check [deployment status](https://github.com/chenhuiyu/PaleoCompute/actions/workflows/pages.yml) before using the expected site URL.
+
 ## The forgotten future
 
 What if yesterday's computational constraints concealed tomorrow's algorithms?

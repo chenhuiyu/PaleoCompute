@@ -41,23 +41,19 @@ See the [full excavation backlog](docs/excavation-backlog.md).
 
 A two-action automaton learns by moving through a finite chain of states.
 
-```mermaid
-flowchart LR
- A["Strong A"] --- B["Weak A"] --- C["Weak B"] --- D["Strong B"]
-```
+![tsetlin-flow](assets/tsetlin-flow.svg)
 
 **Question:** Does greater memory depth always improve adaptation? The [stationary Markov solver](benchmarks/tsetlin_markov.py) investigates this under changing reward distributions. [Experiment notes](results/tsetlin-markov.md) contain recorded values; independently reproduce before relying on them.
 
 ### Exhibit 002 · Self-organizing polynomial networks
 
+![GMDH structure selection](assets/gmdh-flow.svg)
+
 [GMDH](paleocompute/gmdh.py) builds candidate quadratic units and selects layers using held-out validation. A simplified reconstruction, not a claim of modern superiority.
 
 ### Exhibit 001 · Distributed associative memory
 
-```mermaid
-flowchart LR
- Q[Binary query] --> H[Hamming radius] --> L[Hard locations] --> S[Signed counters] --> R[Recall]
-```
+![sdm-flow](assets/sdm-flow.svg)
 
 [Implementation](paleocompute/sdm.py) · [Noise benchmark](benchmarks/noise.py) · [Research protocol](docs/001-sdm.md)
 
@@ -74,10 +70,7 @@ python -m benchmarks.tsetlin_markov
 
 ## From archive to evidence
 
-```mermaid
-flowchart LR
- A[Excavate] --> B[Reconstruct] --> C[Benchmark] --> D[Compare] --> E[Publish]
-```
+![research-flow](assets/research-flow.svg)
 
 | Atlas | Lab | Agent |
 |---|---|---|

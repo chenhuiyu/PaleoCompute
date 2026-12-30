@@ -33,6 +33,17 @@ PaleoCompute is an open laboratory for computational archaeology. We excavate hi
 
 See the [full excavation backlog](docs/excavation-backlog.md).
 
+## Bilingual paper exhibits / 中英双语论文展品
+
+| Exhibit / 展品 | Paper notes / 论文档案 |
+|---|---|
+| Setun | [EN + 中文](docs/papers/setun.md) |
+| GMDH | [EN + 中文](docs/papers/gmdh.md) |
+| SDM | [EN + 中文](docs/papers/sdm.md) |
+| Tsetlin | [EN + 中文](docs/papers/tsetlin.md) |
+
+[Interactive playgrounds / 交互实验源码](docs/playgrounds.html) (open as HTML locally or via configured Pages).
+
 ## Laboratory
 
 ![Research exhibits](assets/exhibits.svg)

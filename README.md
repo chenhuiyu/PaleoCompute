@@ -17,6 +17,8 @@ PaleoCompute is an open laboratory for computational archaeology. We excavate hi
 
 ## Excavation atlas
 
+![Historical timeline](assets/timeline.svg)
+
 | Era | Exhibit | Origin | Research status |
 |:---|:---|:---|:---|
 | 1958 | Setun balanced ternary | USSR | Literature lead |
@@ -28,6 +30,8 @@ PaleoCompute is an open laboratory for computational archaeology. We excavate hi
 See the [full excavation backlog](docs/excavation-backlog.md).
 
 ## Laboratory
+
+![Research exhibits](assets/exhibits.svg)
 
 ### Exhibit 003 · Learning with finite memory
 

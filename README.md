@@ -1,36 +1,57 @@
-<h1 align="center">🦴 PaleoCompute</h1>
-<p align="center"><b>Old algorithms. New machines. New discoveries.</b></p>
-<p align="center">An open laboratory for computational archaeology.</p>
+<p align="center"><img src="assets/banner.svg" alt="PaleoCompute — computational archaeology laboratory" width="100%"></p>
 
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Status](https://img.shields.io/badge/status-early%20research-orange)
+<p align="center">
+<a href="https://github.com/chenhuiyu/PaleoCompute/actions/workflows/research.yml"><img src="https://github.com/chenhuiyu/PaleoCompute/actions/workflows/research.yml/badge.svg" alt="Research CI"></a>
+<img src="https://img.shields.io/badge/license-MIT-c6a66b" alt="MIT">
+<img src="https://img.shields.io/badge/research-open-397c70" alt="Open research">
+<img src="https://img.shields.io/badge/Python-3.10%2B-397c70" alt="Python">
+</p>
 
-## Mission
+<p align="center"><a href="#excavation-atlas">Explore the atlas</a> · <a href="#laboratory">Enter the lab</a> · <a href="#quick-start">Reproduce</a> · <a href="docs/excavation-backlog.md">Research backlog</a></p>
 
-Reviving forgotten algorithms with modern computing. We revisit historical computational ideas, reconstruct their mechanisms, and test whether modern hardware or workloads change their trade-offs. Negative results are welcome.
+## The forgotten future
+
+What if yesterday's computational constraints concealed tomorrow's algorithms?
+
+PaleoCompute is an open laboratory for computational archaeology. We excavate historical ideas across languages and countries, reconstruct their mathematics, and test them against modern workloads. Negative results are exhibits, too.
 
 ## Excavation atlas
 
-| Era | Algorithm | Status |
-|---|---|---|
-| 1988 | Sparse Distributed Memory | Reference implementation |
-| 1982 | Hopfield networks | Planned |
-| 1990s | Holographic reduced representations | Planned |
-| 1970s | Adaptive resonance theory | Planned |
+| Era | Exhibit | Origin | Research status |
+|:---|:---|:---|:---|
+| 1958 | Setun balanced ternary | USSR | Literature lead |
+| 1961 | [Tsetlin automata](docs/003-tsetlin.md) | USSR | Prototype + numerical solver |
+| 1960s–70s | [GMDH](docs/002-gmdh.md) | USSR | Prototype |
+| 1988 | [Sparse Distributed Memory](docs/001-sdm.md) | USA | Prototype + benchmark |
+| 1990s | Holographic reduced representations | Global | Candidate |
 
-## Excavation 001: Sparse Distributed Memory
+See the [full excavation backlog](docs/excavation-backlog.md).
 
-Can a distributed associative memory from 1988 offer useful trade-offs for modern memory workloads?
+## Laboratory
+
+### Exhibit 003 · Learning with finite memory
+
+A two-action automaton learns by moving through a finite chain of states.
 
 ```mermaid
 flowchart LR
- A[Binary query] --> B[Hamming radius]
- B --> C[Active hard locations]
- C --> D[Sum signed counters]
- D --> E[Reconstructed value]
+ A["Strong A"] --- B["Weak A"] --- C["Weak B"] --- D["Strong B"]
 ```
 
-Read the [historical sources and experiment protocol](docs/001-sdm.md).
+**Question:** Does greater memory depth always improve adaptation? The [stationary Markov solver](benchmarks/tsetlin_markov.py) investigates this under changing reward distributions. [Experiment notes](results/tsetlin-markov.md) contain recorded values; independently reproduce before relying on them.
+
+### Exhibit 002 · Self-organizing polynomial networks
+
+[GMDH](paleocompute/gmdh.py) builds candidate quadratic units and selects layers using held-out validation. A simplified reconstruction, not a claim of modern superiority.
+
+### Exhibit 001 · Distributed associative memory
+
+```mermaid
+flowchart LR
+ Q[Binary query] --> H[Hamming radius] --> L[Hard locations] --> S[Signed counters] --> R[Recall]
+```
+
+[Implementation](paleocompute/sdm.py) · [Noise benchmark](benchmarks/noise.py) · [Research protocol](docs/001-sdm.md)
 
 ## Quick start
 
@@ -38,20 +59,26 @@ Read the [historical sources and experiment protocol](docs/001-sdm.md).
 git clone https://github.com/chenhuiyu/PaleoCompute.git
 cd PaleoCompute
 python -m pip install -r requirements.txt
-python -m unittest discover -s tests
+python -m unittest discover -s tests -v
 python -m benchmarks.noise
+python -m benchmarks.tsetlin_markov
 ```
 
-The first experiment compares synthetic binary recall against exact nearest-neighbor retrieval over three seeds. No performance or agent-memory superiority is claimed. Results have not yet been verified.
+## From archive to evidence
 
-## Roadmap
+```mermaid
+flowchart LR
+ A[Excavate] --> B[Reconstruct] --> C[Benchmark] --> D[Compare] --> E[Publish]
+```
 
-- Atlas: historical sources, assumptions, and mathematical reconstructions.
-- Lab: reproducible benchmarks, resource-matched comparisons, CPU/GPU kernels.
-- Agent: source-grounded discovery of historical constraints and testable hypotheses.
+| Atlas | Lab | Agent |
+|---|---|---|
+| Primary sources and historical context | Reproducible experiments and matched baselines | Planned source-grounded research automation |
+
+Research CI is configured for daily runs and code changes. Check [Actions](https://github.com/chenhuiyu/PaleoCompute/actions) for actual run status.
 
 ## Research principles
 
-Separate historical evidence from hypotheses. Publish configurations, seeds, code, and negative results. Never equate synthetic recall with real-world agent performance.
+Distinguish historical evidence from hypotheses. Publish seeds, configurations and negative results. Compare matched resources. Never mistake a synthetic experiment for real-world superiority.
 
-MIT license.
+<p align="center"><sub>Built for curious minds · MIT License</sub></p>

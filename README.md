@@ -9,15 +9,21 @@
 
 <p align="center"><a href="#excavation-atlas">Explore the atlas</a> · <a href="#laboratory">Enter the lab</a> · <a href="#quick-start">Reproduce</a> · <a href="docs/excavation-backlog.md">Research backlog</a></p>
 
+# PaleoCompute · 算法考古实验室
+
+**When the better option keeps changing, can a longer memory make a learner slower?** Start with a two-action automaton from 1961. Increase its memory depth, then change how often the environment switches. Compare your prediction with the [recorded results](results/tsetlin-markov.md).
+
+环境变化越快，记得越多就越好吗？从一台只有两个动作的自动机开始，先猜结果，再用实验检查直觉。
+
+| Question · 研究问题 | Paper notes | Code or evidence |
+| --- | --- | --- |
+| How quickly can a learner change its mind? 多久能改掉旧偏好？ | [Tsetlin](docs/papers/tsetlin.md) | [Stationary solver](benchmarks/tsetlin_markov.py) |
+| When should a network stop growing? 网络何时停止生长？ | [GMDH](docs/papers/gmdh.md) | [Polynomial network](paleocompute/gmdh.py) |
+| How much noise can recall tolerate? 记忆能承受多少噪声？ | [SDM](docs/papers/sdm.md) | [Noise benchmark](benchmarks/noise.py) |
+
 ## Interactive museum
 
-The [museum website source](docs/index.html) integrates Atlas, Lab, Playground and Archive. It includes a live browser-based stationary reward solver and an interactive learning automaton. GitHub Pages deployment is configured; check [deployment status](https://github.com/chenhuiyu/PaleoCompute/actions/workflows/pages.yml) before using the expected site URL.
-
-## The forgotten future
-
-What if yesterday's computational constraints concealed tomorrow's algorithms?
-
-PaleoCompute is an open laboratory for computational archaeology. We excavate historical ideas across languages and countries, reconstruct their mathematics, and test them against modern workloads. Negative results are exhibits, too.
+Open [the museum](docs/index.html) or [the playgrounds](docs/playgrounds.html) locally from a clone. The museum includes a stationary reward solver and a learning automaton. [Reproduce the experiments](#quick-start) · [Suggest a research direction](docs/excavation-backlog.md)
 
 ## Excavation atlas
 

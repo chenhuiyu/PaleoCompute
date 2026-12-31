@@ -94,3 +94,7 @@ Research CI is configured for daily runs and code changes. Check [Actions](https
 Distinguish historical evidence from hypotheses. Publish seeds, configurations and negative results. Compare matched resources. Never mistake a synthetic experiment for real-world superiority.
 
 <p align="center"><sub>Built for curious minds · MIT License</sub></p>
+
+---
+
+[Project map · 项目地图](https://github.com/chenhuiyu/chenhuiyu.github.io#项目地图--project-map) · [Visualize PyTorch](https://github.com/chenhuiyu/tensorcinema) · [Build an agent](https://github.com/chenhuiyu/agent-engineering-from-scratch)
